@@ -13,7 +13,7 @@ export default function Sobre() {
           <div className="absolute -left-5 -top-5 h-full w-full rounded-xl border border-amber-400" />
 
           <Image
-            src="/images/sobre.jpg"
+            src="/img/sobre.jpg"
             alt="Escritório de Advocacia"
             width={700}
             height={850}
