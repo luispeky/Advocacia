@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Nome do Escritório | Advocacia",
-    template: "%s | Nome do Escritório",
+    default: "Advocacia",
+    template: "%s | Advocacia",
   },
   description:
     "Escritório de advocacia especializado em oferecer soluções jurídicas com ética, estratégia e atendimento personalizado.",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.seusite.com.br"),
 
   openGraph: {
-    title: "Nome do Escritório | Advocacia",
+    title: "Advocacia",
     description:
       "Soluções jurídicas com atendimento personalizado, ética e excelência.",
     url: "https://www.seusite.com.br",
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Nome do Escritório | Advocacia",
+    title: "Advocacia",
     description:
       "Soluções jurídicas com atendimento personalizado e excelência.",
   },
